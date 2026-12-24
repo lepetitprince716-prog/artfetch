@@ -18,7 +18,7 @@ use tokio::sync::Semaphore;
 #[command(
     name = "artfetch",
     version,
-    about = "Fast multi-source illustration discovery, completion-gated fetcher, and perceptual dataset stager"
+    about = "Find an artist's illustrations on 13 sites, download them, remove duplicates and convert them to JPEGs for training"
 )]
 struct Cli {
     #[command(subcommand)]
