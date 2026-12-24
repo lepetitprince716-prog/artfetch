@@ -2,7 +2,7 @@
 name = "artfetch"
 version = "0.1.0"
 edition = "2024"
-description = "Fast multi-source illustration discovery, completion-gated fetcher, and perceptual dataset stager"
+description = "Find an artist's illustrations on 13 sites, download them, remove duplicates and convert them to JPEGs for training"
 license = "Apache-2.0"
 repository = "https://github.com/lepetitprince716-prog/artfetch"
 keywords = ["dataset", "illustration", "deduplication", "booru", "lora"]
